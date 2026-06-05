@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@test.com",
+      "password": "A123456",
+      "role": "admin",
+      "name": "Administrador"
+    },
+    {
+      "id": "2",
+      "email": "user@test.com",
+      "password": "A123456",
+      "role": "user",
+      "name": "Usuario"
+    },
+    {
+      "id": "3",
+      "email": "user2@test.com",
+      "password": "A123456",
+      "role": "user",
+      "name": "Usuario 2"
+    }
+  ],
+  "reservations": [
+    {
+      "workspace": "Fiesta en la mañana",
+      "date": "2020-11-04",
+      "startHour": "09:20",
+      "endHour": "12:20",
+      "reason": "Fiesta en la mañana noche y dia",
+      "userId": "3",
+      "id": "LZP8q4ecbik"
+    },
+    {
+      "workspace": "Hola chamo",
+      "date": "2026-05-04",
+      "startHour": "10:30",
+      "endHour": "12:30",
+      "reason": "Fiesta en la noche!!",
+      "userId": "3",
+      "id": "bnEUX7CV-bA"
+    },
+    {
+      "workspace": "Where's Mark",
+      "date": "2030-03-05",
+      "startHour": "07:30",
+      "endHour": "10:30",
+      "reason": "Mark in on the client server!!!!",
+      "userId": "2",
+      "id": "4vZiQSJT8Dw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
